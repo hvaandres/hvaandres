@@ -7,10 +7,10 @@
 
 <hr/>
 
-<h3 align="center">Senior Security Software Engineer | University-Level Instructor | DevSecOps | Cloud Security | Zero Trust | IAM | SRE</h3>
+<h3 align="center">Senior Data & Security Engineer | MLOps | DevSecOps | Cloud Security | Zero Trust | Platform Engineer | SRE</h3>
 
 <p align="center">
-  <i>Building secure, automated, and scalable cloud systems—and helping students learn by building them.</i>
+  <i>Building secure, automated, and scalable cloud systems—and learning machine learning on the go.</i>
 </p>
 
 ---
