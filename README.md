@@ -7,10 +7,10 @@
 
 <hr/>
 
-<h3 align="center">Senior Security Software Engineer | DevSecOps | Cloud Security | Zero Trust | IAM | SRE</h3>
+<h3 align="center">Senior Security Software Engineer | University-Level Instructor | DevSecOps | Cloud Security | Zero Trust | IAM | SRE</h3>
 
 <p align="center">
-  <i>Building secure, automated, and scalable cloud systems across Azure, AWS, and GCP.</i>
+  <i>Building secure, automated, and scalable cloud systems—and helping students learn by building them.</i>
 </p>
 
 ---
@@ -34,10 +34,15 @@
   <li>⚙️ Engineering secure platforms with <b>DevSecOps, Zero Trust, IAM, Kubernetes, Terraform, GitOps</b>.</li>
   <li>🤖 Automation-focused: API Security, Python tooling, CI/CD security, cloud policy enforcement.</li>
   <li>🧪 Expanding into <b>MLOps, secure ML pipelines, AI security automation</b>.</li>
-  <li>👨‍🏫 Mentor helping engineers master DevOps, IaC, and modern cloud security.</li>
+  <li>👨‍🏫 University-level instructor and mentor helping learners master DevOps, IaC, and modern cloud security.</li>
   <li>🎯 Goal: <b>Principal Security Software Engineer or Product Engineering Manager</b>.</li>
 </ul>
 
+<h2>🎓 Teaching Through Hands-On Projects</h2>
+
+<p>
+I teach at the university level and want students to learn by doing: building practical projects, automating real workflows, and exploring how AI can be applied responsibly in security. My teaching interests include cybersecurity, cloud, automation, and AI-enabled security engineering.
+</p>
 
 ---
 
@@ -126,6 +131,24 @@ I run <b>Space Creators</b>, a community where we help developers and security e
 </div>
 
 
+
+---
+
+<h2>🛡️ Live Cybersecurity Watch</h2>
+
+<p>
+The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities (KEV) Catalog. This feed highlights vulnerabilities known to be exploited in the wild; CISA provides an added date (not a per-vulnerability time). The catalog refresh timestamp is shown in UTC.
+</p>
+
+<!--START_SECTION:cisa-kev-->
+| Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
+| --- | --- | --- | --- | --- |
+| [**Microsoft Azure API Management Incorrect Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)<br/><sub>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</sub> | 2026-12-04 | Microsoft / Azure API Management (APIM) | Unknown | 2026-12-07 |
+| [**Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)<br/><sub>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</sub> | 2026-12-04 | Ping Identity / PingIDM | Unknown | 2026-12-07 |
+| [**Ping Identity PingIDM Improper Preservation of Permissions Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)<br/><sub>Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</sub> | 2026-12-04 | Ping Identity / PingIDM | Unknown | 2026-12-07 |
+
+_CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+<!--END_SECTION:cisa-kev-->
 
 ---
 
