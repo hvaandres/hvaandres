@@ -44,6 +44,10 @@
 I teach at the university level and want students to learn by doing: building practical projects, automating real workflows, and exploring how AI can be applied responsibly in security. My teaching interests include cybersecurity, cloud, automation, and AI-enabled security engineering.
 </p>
 
+<p align="center">
+  <img src="./assets/hands-on-security-lab.svg" alt="A hands-on security learning path connecting cloud labs, AI and automation, and cyber defense." width="100%" />
+</p>
+
 ---
 
 <h2>🌌 Space Creators — My Engineering Community</h2>
@@ -155,19 +159,21 @@ _CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilit
 <h2>📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hvaandres&show_icons=true&theme=tokyonight" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hvaandres&layout=compact&theme=tokyonight" height="180px" />
+  <img src="./assets/github-stats.svg" width="49%" alt="GitHub profile stats: repositories, stars, forks, and followers." />
+  <img src="./assets/top-languages.svg" width="49%" alt="Most common primary languages across original public repositories." />
 </div>
 
 ---
 
 <!--START_SECTION:activity-->
-<h2>📈 + 🔥 = My Recent Activity</h2>
+<h2>📈 Recent GitHub Activity</h2>
+<p><i>Latest public events · timestamps in UTC</i></p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hvaandres&bg_color=0d1117&color=00c6ff&line=00c6ff&point=ffffff&area=true&hide_border=true" />
-</div>
-
+- **Dec 06, 2026 · 06:49 UTC** — Starred [caytis/team-6-trivia](https://github.com/caytis/team-6-trivia)
+- **Dec 03, 2026 · 20:14 UTC** — Forked [meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook) to [a new repository](https://github.com/hvaandres/meta-model-cookbook)
+- **Nov 19, 2026 · 19:02 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
+- **Nov 19, 2026 · 17:59 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
+- **Nov 19, 2026 · 05:53 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
 <!--END_SECTION:activity-->
 
 ---
@@ -192,7 +198,8 @@ _CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilit
 
 <p align="center"><i>Daily Inspiration</i></p>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-</p>
+<!--START_SECTION:inspiration-->
+<p align="center"><i>Curiosity finds the edge case; practice turns it into protection.</i></p>
+<p align="center"><sub>2026-12-07 UTC · A daily thought for builders</sub></p>
+<!--END_SECTION:inspiration-->
 
