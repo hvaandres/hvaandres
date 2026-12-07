@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
+| [**Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145693)<br/><sub>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user&#x27;s session, allowing the attacker to read or send mail as that user.</sub> | 2026-12-07 | Microsoft / Exchange Server | Unknown | 2026-12-10 |
 | [**Microsoft Azure API Management Incorrect Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)<br/><sub>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</sub> | 2026-12-04 | Microsoft / Azure API Management (APIM) | Unknown | 2026-12-07 |
 | [**Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)<br/><sub>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</sub> | 2026-12-04 | Ping Identity / PingIDM | Unknown | 2026-12-07 |
-| [**Ping Identity PingIDM Improper Preservation of Permissions Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)<br/><sub>Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</sub> | 2026-12-04 | Ping Identity / PingIDM | Unknown | 2026-12-07 |
 
-_CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -195,11 +195,11 @@ _CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilit
 
 <p align="center"><img src="./assets/activity-dashboard.svg" alt="Daily GitHub activity dashboard showing a 30-day event breakdown and latest update time." width="100%" /></p>
 
+- **Dec 07, 2026 · 04:06 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
+- **Dec 07, 2026 · 04:01 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
+- **Dec 07, 2026 · 03:46 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
+- **Dec 07, 2026 · 03:35 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
 - **Dec 06, 2026 · 06:49 UTC** — Starred [caytis/team-6-trivia](https://github.com/caytis/team-6-trivia)
-- **Dec 03, 2026 · 20:14 UTC** — Forked [meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook) to [a new repository](https://github.com/hvaandres/meta-model-cookbook)
-- **Nov 19, 2026 · 19:02 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
-- **Nov 19, 2026 · 17:59 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
-- **Nov 19, 2026 · 05:53 UTC** — Updated on `main` in [hvaandres/DevOps\_Intro](https://github.com/hvaandres/DevOps_Intro)
 <!--END_SECTION:activity-->
 
 ---
