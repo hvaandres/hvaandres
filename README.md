@@ -19,11 +19,11 @@
 
 <div>
   <a href="https://github.com/hvaandres" style="display:inline-block;">
-    <img src="https://komarev.com/ghpvc/?username=hvaandres&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="hvaandres" />
+    <img src="https://komarev.com/ghpvc/?username=hvaandres&label=PROFILE+VIEWS&color=7C5CFC&style=for-the-badge" alt="Profile views" />
   </a>
   
- <a href="https://github.com/hvaandres/hvaandres/blob/main/Andre%27s%20Resume%20-%20Fromal.pdf" target="_blank" style="display:inline-block; margin-left:10px;">
-  <img src="https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge&logo=adobeacrobat&logoColor=white" />
+ <a href="https://github.com/hvaandres/hvaandres/blob/main/Andre%27s%20Resume%20-%20Fromal.pdf" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-left:10px;">
+  <img src="https://img.shields.io/badge/VIEW-RESUME-0EA5E9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=111827" alt="View resume PDF" />
 </a>
 
 
@@ -44,7 +44,7 @@
 I’m currently teaching about <b>110 university students</b> in <b>Computer Forensics</b>, <b>Cloud</b>, <b>Incident Response</b>, and <b>Introduction to Linux</b>. My goal is to make learning practical: students investigate real artifacts, analyze network traffic, build cloud controls, and learn to automate security work.
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/hvaandres/"><strong>🔗 Connect with me on LinkedIn ↗</strong></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/hvaandres/"><strong>🔗 CONNECT WITH ME ON LINKEDIN ↗</strong></a></p>
 
 <h3>🧪 Projects That Bring the Curriculum to Life</h3>
 
@@ -83,9 +83,9 @@ I run <b>Space Creators</b>, a community where we help developers and security e
   <li>🎯 Career coaching & mentoring</li>
 </ul>
 
-<p align="left">
-  <a href="https://discord.gg/4kFKpXAZ" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-Join%20Space%20Creators-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
+<p align="center">
+  <a href="https://discord.gg/4kFKpXAZ" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/BUILD_TOGETHER-SPACE_CREATORS-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=111827" alt="Join Space Creators on Discord" />
   </a>
 </p>
 
@@ -203,14 +203,17 @@ _CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilit
 <h2>📬 Connect With Me</h2>
 
 <div align="center"> 
-  <a href="https://www.youtube.com/channel/UCgWt5jQo5OLyMdlR0FbSmEQ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://instagram.com/hvaandres" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://discord.gg/4kFKpXAZ" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="mailto:hello@aharo.dev"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/hvaandres/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.buymeacoffee.com/hvaandres" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"></a>
-  <a href="https://developers.google.com/profile/u/Hvaandres" target="_blank"><img src="https://img.shields.io/badge/Android_Dev-a4c639?style=for-the-badge&logo=android&logoColor=white"></a>
-  
+  <a href="https://www.youtube.com/channel/UCgWt5jQo5OLyMdlR0FbSmEQ" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WATCH-MY_CHANNEL-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111827" alt="Watch my YouTube channel" /></a>
+  <a href="https://instagram.com/hvaandres" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FOLLOW-ON_INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111827" alt="Follow on Instagram" /></a>
+  <a href="https://www.linkedin.com/in/hvaandres/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/CONNECT-ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:hello@aharo.dev"><img src="https://img.shields.io/badge/SAY-HELLO-7C5CFC?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111827" alt="Email me" /></a>
+
+  <br/><br/>
+
+  <a href="https://discord.gg/4kFKpXAZ" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/JOIN-SPACE_CREATORS-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=111827" alt="Join Space Creators" /></a>
+  <a href="https://www.buymeacoffee.com/hvaandres" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SUPPORT-MY_WORK-8A5A00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=FFDD00&labelColor=111827" alt="Buy me a coffee" /></a>
+  <a href="https://developers.google.com/profile/u/Hvaandres" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ANDROID-DEV_PROFILE-247A4B?style=for-the-badge&logo=android&logoColor=3DDC84&labelColor=111827" alt="View my Android developer profile" /></a>
+
   <br/><br/>
   <!-- Snake Contribution Animation -->
   <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
