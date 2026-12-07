@@ -41,18 +41,32 @@
 <h2>🎓 Teaching Through Hands-On Projects</h2>
 
 <p>
-I teach at the university level and want students to learn by doing: building practical projects, automating real workflows, and exploring how AI can be applied responsibly in security. My teaching interests include cybersecurity, cloud, automation, and AI-enabled security engineering.
+I’m currently teaching about <b>110 university students</b> in <b>Computer Forensics</b>, <b>Cloud</b>, <b>Incident Response</b>, and <b>Introduction to Linux</b>. My goal is to make learning practical: students investigate real artifacts, analyze network traffic, build cloud controls, and learn to automate security work.
 </p>
 
-<p align="center">
-  <img src="./assets/hands-on-security-lab.svg" alt="A hands-on security learning path connecting cloud labs, AI and automation, and cyber defense." width="100%" />
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/hvaandres/"><strong>🔗 Connect with me on LinkedIn ↗</strong></a></p>
 
-<h3 align="center">🔭 The Security Learning Orbit</h3>
+<h3>🧪 Projects That Bring the Curriculum to Life</h3>
 
-<p align="center">
-  <img src="./assets/security-learning-orbit.svg" alt="Circular diagram connecting hands-on projects with AI security, cloud engineering, automation, and cyber defense." width="85%" />
-</p>
+| Focus | Project | What it explores |
+| --- | --- | --- |
+| Digital forensics | [Forensics Lab Generator](https://github.com/hvaandres/CYBR2800-Forensics-Labs) | Builds forensic disk images for students to investigate in guided labs. |
+| Incident response | [PCAP Analyzer](https://github.com/hvaandres/PcapAnalyzer) | Inspects packet captures and extracts useful network-traffic insights. |
+| Threat intelligence | [sus-0-meter](https://github.com/hvaandres/sus-0-meter) | Combines VirusTotal and open-source intelligence to assess suspicious files and URLs. |
+| Cloud security | [Azure Policy as Code](https://github.com/hvaandres/EPAC-Azure-Policies) | Automates Azure policy deployment for security and compliance. |
+
+```mermaid
+flowchart LR
+  Students["~110 students"] --> Labs["Hands-on projects"]
+  Labs --> Forensics["Computer forensics"]
+  Labs --> Cloud["Cloud security"]
+  Labs --> Response["Incident response"]
+  Labs --> Linux["Introduction to Linux"]
+  Forensics --> ForensicsLab["Forensics Lab Generator"]
+  Response --> PCAP["PCAP Analyzer"]
+  Response --> Threats["Threat-intelligence scanner"]
+  Cloud --> Policy["Azure Policy as Code"]
+```
 
 ---
 
