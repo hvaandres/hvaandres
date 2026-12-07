@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh GitHub profile statistics, public activity, and daily inspiration."""
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import html
 import json
 import os
@@ -37,6 +37,12 @@ LANGUAGE_COLORS = (
     "#ff7b72",
     "#7ee787",
 )
+ACTIVITY_CATEGORIES = (
+    ("Code & automation", "#58a6ff"),
+    ("Pull requests", "#a78bfa"),
+    ("Issues & reviews", "#f2cc60"),
+    ("Community", "#56d4dd"),
+)
 
 
 def fetch_json(path: str) -> object:
@@ -68,6 +74,20 @@ def fetch_repositories() -> list[dict]:
         if len(batch) < 100:
             return repositories
         page += 1
+
+
+def fetch_events() -> list[dict]:
+    events = []
+    for page in range(1, 4):
+        batch = fetch_json(
+            f"users/{USERNAME}/events/public?per_page=100&page={page}"
+        )
+        if not isinstance(batch, list):
+            raise ValueError("Unexpected response from GitHub events API")
+        events.extend(batch)
+        if len(batch) < 100:
+            break
+    return events
 
 
 def svg_text(value: object) -> str:
@@ -269,7 +289,108 @@ def render_activity(events: list[dict]) -> str:
     return (
         "<h2>📈 Recent GitHub Activity</h2>\n"
         "<p><i>Latest public events · timestamps in UTC</i></p>\n\n"
+        '<p align="center"><img src="./assets/activity-dashboard.svg" '
+        'alt="Daily GitHub activity dashboard showing a 30-day event breakdown '
+        'and latest update time." width="100%" /></p>\n\n'
         + "\n".join(entries)
+    )
+
+
+def event_datetime(event: dict) -> datetime:
+    return datetime.fromisoformat(
+        event["created_at"].replace("Z", "+00:00")
+    ).astimezone(timezone.utc)
+
+
+def event_category(event: dict) -> int | None:
+    event_type = event.get("type")
+    if event_type == "PushEvent":
+        return 0
+    if event_type == "PullRequestEvent":
+        return 1
+    if event_type in ("IssuesEvent", "IssueCommentEvent"):
+        return 2
+    if event_type in ("WatchEvent", "ForkEvent", "CreateEvent", "ReleaseEvent"):
+        return 3
+    return None
+
+
+def render_activity_dashboard(events: list[dict], checked_at: datetime) -> str:
+    cutoff = checked_at - timedelta(days=30)
+    counts = [0] * len(ACTIVITY_CATEGORIES)
+    for event in events:
+        category = event_category(event)
+        if category is not None and event_datetime(event) >= cutoff:
+            counts[category] += 1
+
+    total = sum(counts)
+    radius = 68
+    circumference = 2 * 3.141592653589793 * radius
+    offset = 0.0
+    arcs = []
+    if total:
+        for count, (_, color) in zip(counts, ACTIVITY_CATEGORIES):
+            if not count:
+                continue
+            length = circumference * count / total
+            arcs.append(
+                f'<circle cx="150" cy="159" r="{radius}" fill="none" '
+                f'stroke="{color}" stroke-width="16" '
+                f'stroke-dasharray="{length:.2f} {circumference - length:.2f}" '
+                f'stroke-dashoffset="{-offset:.2f}" '
+                'transform="rotate(-90 150 159)"/>'
+            )
+            offset += length
+
+    legend = []
+    for index, ((label, color), count) in enumerate(
+        zip(ACTIVITY_CATEGORIES, counts)
+    ):
+        y = 116 + index * 36
+        legend.append(
+            f'<circle cx="326" cy="{y - 4}" r="5" fill="{color}"/>'
+            f'<text x="342" y="{y}" fill="#c9d1d9" font-size="13" '
+            f'font-family="Arial,sans-serif">{svg_text(label)}</text>'
+            f'<text x="850" y="{y}" text-anchor="end" fill="#f0f6fc" '
+            f'font-size="14" font-family="Arial,sans-serif" '
+            f'font-weight="700">{count}</text>'
+        )
+
+    if events:
+        latest = max(events, key=event_datetime)
+        latest_label = event_datetime(latest).strftime("%b %d, %Y · %H:%M UTC")
+    else:
+        latest_label = "No public events found"
+
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" '
+        'viewBox="0 0 900 290" role="img" aria-labelledby="title">'
+        '<title id="title">Daily GitHub activity dashboard</title>'
+        '<rect width="900" height="290" rx="18" fill="#0d1117" '
+        'stroke="#30363d"/>'
+        '<text x="30" y="39" fill="#58a6ff" font-size="16" '
+        'font-family="Arial,sans-serif" font-weight="700" '
+        'letter-spacing="1.5">ACTIVITY PULSE</text>'
+        f'<text x="870" y="39" text-anchor="end" fill="#8b949e" '
+        f'font-size="11" font-family="Arial,sans-serif">CHECKED '
+        f'{checked_at.strftime("%Y-%m-%d %H:%M UTC")}</text>'
+        '<circle cx="150" cy="159" r="68" fill="none" stroke="#21262d" '
+        'stroke-width="16"/>'
+        + "".join(arcs)
+        + f'<text x="150" y="155" text-anchor="middle" fill="#f0f6fc" '
+        f'font-size="30" font-family="Arial,sans-serif" '
+        f'font-weight="700">{total}</text>'
+        '<text x="150" y="177" text-anchor="middle" fill="#8b949e" '
+        'font-size="11" font-family="Arial,sans-serif">EVENTS · 30 DAYS</text>'
+        '<text x="314" y="77" fill="#8b949e" font-size="11" '
+        'font-family="Arial,sans-serif" letter-spacing="1">PUBLIC ACTIVITY BREAKDOWN</text>'
+        + "".join(legend)
+        + '<line x1="30" y1="253" x2="870" y2="253" stroke="#30363d"/>'
+        + f'<text x="30" y="274" fill="#8b949e" font-size="11" '
+        f'font-family="Arial,sans-serif">LATEST PUBLIC EVENT</text>'
+        + f'<text x="870" y="274" text-anchor="end" fill="#c9d1d9" '
+        f'font-size="12" font-family="Arial,sans-serif">{svg_text(latest_label)}</text>'
+        + "</svg>\n"
     )
 
 
@@ -297,14 +418,19 @@ def write_if_changed(path: Path, content: str) -> None:
 def main() -> None:
     profile = fetch_json(f"users/{USERNAME}")
     repositories = fetch_repositories()
-    events = fetch_json(f"users/{USERNAME}/events/public?per_page=100")
-    if not isinstance(profile, dict) or not isinstance(events, list):
+    events = fetch_events()
+    if not isinstance(profile, dict):
         raise ValueError("Unexpected response from GitHub profile API")
 
     ASSETS_DIR.mkdir(exist_ok=True)
     write_if_changed(ASSETS_DIR / "github-stats.svg", render_stats(profile, repositories))
     write_if_changed(
         ASSETS_DIR / "top-languages.svg", render_languages(repositories)
+    )
+    checked_at = datetime.now(timezone.utc)
+    write_if_changed(
+        ASSETS_DIR / "activity-dashboard.svg",
+        render_activity_dashboard(events, checked_at),
     )
 
     today = datetime.now(timezone.utc).date()
@@ -323,7 +449,7 @@ def main() -> None:
     README_PATH.write_text(readme, encoding="utf-8")
     print(
         f"Updated GitHub stats for {len(repositories)} public repositories, "
-        f"{len(events)} recent events, and today's inspiration."
+        f"{len(events)} public events, activity dashboard, and today's inspiration."
     )
 
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="title description">
+  <title id="title">Hands-on security learning orbit</title>
+  <desc id="description">A hands-on student project sits at the center of AI in security, cloud, automation, and cyber defense.</desc>
+  <defs>
+    <linearGradient id="orbit-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121b35"/>
+      <stop offset="1" stop-color="#08111f"/>
+    </linearGradient>
+    <linearGradient id="orbit-line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41d1ff"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#65e6aa"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".35" cy=".25">
+      <stop offset="0" stop-color="#253b68"/>
+      <stop offset="1" stop-color="#141d35"/>
+    </radialGradient>
+    <filter id="orbit-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="900" height="610" rx="26" fill="url(#orbit-bg)"/>
+  <text x="450" y="52" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2">A CONNECTED SECURITY CLASSROOM</text>
+  <text x="450" y="80" text-anchor="middle" fill="#a8b8d8" font-family="Arial, sans-serif" font-size="14">Projects turn these disciplines into one practical learning loop.</text>
+
+  <circle cx="450" cy="347" r="189" fill="none" stroke="#27334f" stroke-width="1.5" stroke-dasharray="4 9"/>
+  <circle cx="450" cy="347" r="189" fill="none" stroke="url(#orbit-line)" stroke-width="2" opacity=".7"/>
+  <circle cx="450" cy="347" r="105" fill="#41d1ff" opacity=".12" filter="url(#orbit-glow)"/>
+
+  <g fill="none" stroke="#61749b" stroke-width="2" stroke-linecap="round">
+    <path d="M450 206v32"/>
+    <path d="M592 347h-32"/>
+    <path d="M450 456v32"/>
+    <path d="M308 347h32"/>
+  </g>
+  <g fill="#a9b9d8">
+    <path d="m446 233 4 8 4-8Z"/>
+    <path d="m563 343 8 4-8 4Z"/>
+    <path d="m446 477 4 8 4-8Z"/>
+    <path d="m337 343-8 4 8 4Z"/>
+  </g>
+
+  <circle cx="450" cy="168" r="66" fill="#101e33" stroke="#41d1ff" stroke-width="2"/>
+  <text x="450" y="163" text-anchor="middle" fill="#6ed9ff" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">AI IN</text>
+  <text x="450" y="183" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">SECURITY</text>
+
+  <circle cx="639" cy="347" r="66" fill="#151a38" stroke="#a78bfa" stroke-width="2"/>
+  <text x="639" y="342" text-anchor="middle" fill="#b7aaff" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">CLOUD</text>
+  <text x="639" y="362" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">ENGINEERING</text>
+
+  <circle cx="450" cy="536" r="54" fill="#10251f" stroke="#65e6aa" stroke-width="2"/>
+  <text x="450" y="532" text-anchor="middle" fill="#71e6ad" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">CYBER</text>
+  <text x="450" y="550" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="13" font-weight="700">DEFENSE</text>
+
+  <circle cx="261" cy="347" r="66" fill="#2a2115" stroke="#f2cc60" stroke-width="2"/>
+  <text x="261" y="342" text-anchor="middle" fill="#f2cc60" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">AUTOMATION</text>
+  <text x="261" y="362" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">AT SCALE</text>
+
+  <circle cx="450" cy="347" r="96" fill="url(#core)" stroke="url(#orbit-line)" stroke-width="2.5"/>
+  <circle cx="450" cy="347" r="84" fill="none" stroke="#7383aa" stroke-width="1" opacity=".45"/>
+  <text x="450" y="326" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="17" font-weight="700">HANDS-ON</text>
+  <text x="450" y="351" text-anchor="middle" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="17" font-weight="700">PROJECT</text>
+  <text x="450" y="376" text-anchor="middle" fill="#b7c8e5" font-family="Arial, sans-serif" font-size="12">BUILD · TEST · LEARN</text>
+</svg>

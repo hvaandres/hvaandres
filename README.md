@@ -48,6 +48,12 @@ I teach at the university level and want students to learn by doing: building pr
   <img src="./assets/hands-on-security-lab.svg" alt="A hands-on security learning path connecting cloud labs, AI and automation, and cyber defense." width="100%" />
 </p>
 
+<h3 align="center">🔭 The Security Learning Orbit</h3>
+
+<p align="center">
+  <img src="./assets/security-learning-orbit.svg" alt="Circular diagram connecting hands-on projects with AI security, cloud engineering, automation, and cyber defense." width="85%" />
+</p>
+
 ---
 
 <h2>🌌 Space Creators — My Engineering Community</h2>
@@ -168,6 +174,8 @@ _CISA KEV catalog refreshed 2026-12-04 18:49 UTC · 1,814 exploited vulnerabilit
 <!--START_SECTION:activity-->
 <h2>📈 Recent GitHub Activity</h2>
 <p><i>Latest public events · timestamps in UTC</i></p>
+
+<p align="center"><img src="./assets/activity-dashboard.svg" alt="Daily GitHub activity dashboard showing a 30-day event breakdown and latest update time." width="100%" /></p>
 
 - **Dec 06, 2026 · 06:49 UTC** — Starred [caytis/team-6-trivia](https://github.com/caytis/team-6-trivia)
 - **Dec 03, 2026 · 20:14 UTC** — Forked [meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook) to [a new repository](https://github.com/hvaandres/meta-model-cookbook)
