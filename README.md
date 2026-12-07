@@ -44,7 +44,11 @@
 I’m currently teaching about <b>110 university students</b> in <b>Computer Forensics</b>, <b>Cloud</b>, <b>Incident Response</b>, and <b>Introduction to Linux</b>. My goal is to make learning practical: students investigate real artifacts, analyze network traffic, build cloud controls, and learn to automate security work.
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/hvaandres/"><strong>🔗 CONNECT WITH ME ON LINKEDIN ↗</strong></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/hvaandres/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/%F0%9F%94%97%20CONNECT%20WITH%20ME-ON%20LINKEDIN%20%E2%86%97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" alt="🔗 CONNECT WITH ME ON LINKEDIN ↗" />
+  </a>
+</p>
 
 <h3>🧪 Projects That Bring the Curriculum to Life</h3>
 
