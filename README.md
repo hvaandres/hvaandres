@@ -195,11 +195,11 @@ _CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilit
 
 <p align="center"><img src="./assets/activity-dashboard.svg" alt="Daily GitHub activity dashboard showing a 30-day event breakdown and latest update time." width="100%" /></p>
 
+- **Dec 08, 2026 · 05:04 UTC** — Starred [jbr-ish/IT3200](https://github.com/jbr-ish/IT3200)
+- **Dec 08, 2026 · 04:59 UTC** — Starred [nmeyers103/aws-cloud-study-timer](https://github.com/nmeyers103/aws-cloud-study-timer)
+- **Dec 08, 2026 · 04:59 UTC** — Starred [icemanywh1992/cloud-evidence-validator](https://github.com/icemanywh1992/cloud-evidence-validator)
 - **Dec 07, 2026 · 04:06 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
 - **Dec 07, 2026 · 04:01 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
-- **Dec 07, 2026 · 03:46 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
-- **Dec 07, 2026 · 03:35 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
-- **Dec 06, 2026 · 06:49 UTC** — Starred [caytis/team-6-trivia](https://github.com/caytis/team-6-trivia)
 <!--END_SECTION:activity-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Curiosity finds the edge case; practice turns it into protection.</i></p>
-<p align="center"><sub>2026-12-07 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Make the secure path the path students know how to build.</i></p>
+<p align="center"><sub>2026-12-08 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
