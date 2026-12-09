@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145693)<br/><sub>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user&#x27;s session, allowing the attacker to read or send mail as that user.</sub> | 2026-12-07 | Microsoft / Exchange Server | Unknown | 2026-12-10 |
-| [**Microsoft Azure API Management Incorrect Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)<br/><sub>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</sub> | 2026-12-04 | Microsoft / Azure API Management (APIM) | Unknown | 2026-12-07 |
-| [**Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)<br/><sub>Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</sub> | 2026-12-04 | Ping Identity / PingIDM | Unknown | 2026-12-07 |
+| [**Microsoft .NET Framework Code Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)<br/><sub>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.</sub> | 2026-12-09 | Microsoft / .NET Framework | Unknown | 2026-12-12 |
+| [**F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code (&#x27;Eval Injection&#x27;) Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)<br/><sub>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</sub> | 2026-12-09 | F5 / BIG-IP APM | Unknown | 2026-12-12 |
+| [**F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-144435)<br/><sub>F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.</sub> | 2026-12-09 | F5 / AI Guardrails and Red Team | Unknown | 2026-12-23 |
 
-_CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-09 17:20 UTC · 1,819 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -195,11 +195,11 @@ _CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilit
 
 <p align="center"><img src="./assets/activity-dashboard.svg" alt="Daily GitHub activity dashboard showing a 30-day event breakdown and latest update time." width="100%" /></p>
 
+- **Dec 09, 2026 · 06:10 UTC** — Starred [earljax-cybr/cyber-uvu-student-projects](https://github.com/earljax-cybr/cyber-uvu-student-projects)
+- **Dec 09, 2026 · 02:47 UTC** — Forked [AshersHolland/ravenridge-murder-mystery-lab](https://github.com/AshersHolland/ravenridge-murder-mystery-lab) to [a new repository](https://github.com/hvaandres/ravenridge-murder-mystery-lab)
+- **Dec 09, 2026 · 02:47 UTC** — Starred [AshersHolland/ravenridge-murder-mystery-lab](https://github.com/AshersHolland/ravenridge-murder-mystery-lab)
 - **Dec 08, 2026 · 05:04 UTC** — Starred [jbr-ish/IT3200](https://github.com/jbr-ish/IT3200)
 - **Dec 08, 2026 · 04:59 UTC** — Starred [nmeyers103/aws-cloud-study-timer](https://github.com/nmeyers103/aws-cloud-study-timer)
-- **Dec 08, 2026 · 04:59 UTC** — Starred [icemanywh1992/cloud-evidence-validator](https://github.com/icemanywh1992/cloud-evidence-validator)
-- **Dec 07, 2026 · 04:06 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
-- **Dec 07, 2026 · 04:01 UTC** — Updated on `main` in [hvaandres/hvaandres](https://github.com/hvaandres/hvaandres)
 <!--END_SECTION:activity-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-07 17:52 UTC · 1,815 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Make the secure path the path students know how to build.</i></p>
-<p align="center"><sub>2026-12-08 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
+<p align="center"><sub>2026-12-09 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
