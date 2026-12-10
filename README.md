@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Microsoft .NET Framework Code Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)<br/><sub>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.</sub> | 2026-12-09 | Microsoft / .NET Framework | Unknown | 2026-12-12 |
-| [**F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code (&#x27;Eval Injection&#x27;) Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)<br/><sub>F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</sub> | 2026-12-09 | F5 / BIG-IP APM | Unknown | 2026-12-12 |
-| [**F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-144435)<br/><sub>F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.</sub> | 2026-12-09 | F5 / AI Guardrails and Red Team | Unknown | 2026-12-23 |
+| [**JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)<br/><sub>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</sub> | 2026-12-10 | JetBrains / TeamCity | Unknown | 2026-12-13 |
+| [**Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577)<br/><sub>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</sub> | 2026-12-10 | Fortinet / FortiAnalyzer and FortiManager | Unknown | 2026-12-13 |
+| [**Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342)<br/><sub>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</sub> | 2026-12-10 | Palo Alto Networks / PAN-OS | Unknown | 2026-12-24 |
 
-_CISA KEV catalog refreshed 2026-12-09 17:20 UTC · 1,819 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-10 20:48 UTC · 1,825 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-09 17:20 UTC · 1,819 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
-<p align="center"><sub>2026-12-09 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
+<p align="center"><sub>2026-12-10 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
