@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
+| [**Vite Improper Encoding or Escaping of Output Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)<br/><sub>Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.</sub> | 2026-12-11 | Vite / Vite | Unknown | 2026-12-14 |
 | [**JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)<br/><sub>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</sub> | 2026-12-10 | JetBrains / TeamCity | Unknown | 2026-12-13 |
 | [**Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577)<br/><sub>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</sub> | 2026-12-10 | Fortinet / FortiAnalyzer and FortiManager | Unknown | 2026-12-13 |
-| [**Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-0342)<br/><sub>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</sub> | 2026-12-10 | Palo Alto Networks / PAN-OS | Unknown | 2026-12-24 |
 
-_CISA KEV catalog refreshed 2026-12-10 20:48 UTC · 1,825 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-11 20:18 UTC · 1,826 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-10 20:48 UTC · 1,825 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
-<p align="center"><sub>2026-12-10 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Every hands-on lab is a rehearsal for defending something real.</i></p>
+<p align="center"><sub>2026-12-11 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
