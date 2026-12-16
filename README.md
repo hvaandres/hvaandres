@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
+| [**ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)<br/><sub>ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.</sub> | 2026-12-15 | ONLYOFFICE / Workspace | Unknown | 2026-12-18 |
+| [**Broadcom VMware vCenter Server Improper Authentication Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)<br/><sub>Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.</sub> | 2026-12-15 | Broadcom / VMware vCenter Server | Unknown | 2026-12-18 |
 | [**Vite Improper Encoding or Escaping of Output Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)<br/><sub>Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.</sub> | 2026-12-11 | Vite / Vite | Unknown | 2026-12-14 |
-| [**JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)<br/><sub>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</sub> | 2026-12-10 | JetBrains / TeamCity | Unknown | 2026-12-13 |
-| [**Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-147577)<br/><sub>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</sub> | 2026-12-10 | Fortinet / FortiAnalyzer and FortiManager | Unknown | 2026-12-13 |
 
-_CISA KEV catalog refreshed 2026-12-11 20:18 UTC · 1,826 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-15 17:48 UTC · 1,828 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-11 20:18 UTC · 1,826 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Make the secure path the path students know how to build.</i></p>
-<p align="center"><sub>2026-12-15 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
+<p align="center"><sub>2026-12-16 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
