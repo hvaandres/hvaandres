@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)<br/><sub>ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.</sub> | 2026-12-15 | ONLYOFFICE / Workspace | Unknown | 2026-12-18 |
-| [**Broadcom VMware vCenter Server Improper Authentication Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)<br/><sub>Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.</sub> | 2026-12-15 | Broadcom / VMware vCenter Server | Unknown | 2026-12-18 |
-| [**Vite Improper Encoding or Escaping of Output Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)<br/><sub>Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.</sub> | 2026-12-11 | Vite / Vite | Unknown | 2026-12-14 |
+| [**Apple Multiple Products Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2022-32793)<br/><sub>Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.</sub> | 2026-12-16 | Apple / Multiple Products | Unknown | 2026-12-19 |
+| [**Apple Multiple Products Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2022-26771)<br/><sub>Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.</sub> | 2026-12-16 | Apple / Multiple Products | Unknown | 2026-12-19 |
+| [**Google Chromium Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2024-3157)<br/><sub>Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.</sub> | 2026-12-16 | Google / Chromium | Unknown | 2026-12-30 |
 
-_CISA KEV catalog refreshed 2026-12-15 17:48 UTC · 1,828 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-16 20:17 UTC · 1,850 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-15 17:48 UTC · 1,828 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
-<p align="center"><sub>2026-12-16 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
+<p align="center"><sub>2026-12-17 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
