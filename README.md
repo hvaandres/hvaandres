@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Apple Multiple Products Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2022-32793)<br/><sub>Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.</sub> | 2026-12-16 | Apple / Multiple Products | Unknown | 2026-12-19 |
-| [**Apple Multiple Products Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2022-26771)<br/><sub>Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.</sub> | 2026-12-16 | Apple / Multiple Products | Unknown | 2026-12-19 |
-| [**Google Chromium Out-of-Bounds Write Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2024-3157)<br/><sub>Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.</sub> | 2026-12-16 | Google / Chromium | Unknown | 2026-12-30 |
+| [**Barracuda Email Security Gateway OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-151754)<br/><sub>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</sub> | 2026-12-17 | Barracuda Networks / Email Security Gateway (ESG) | Unknown | 2026-12-20 |
+| [**Drupal Core Missing Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-154269)<br/><sub>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</sub> | 2026-12-17 | Drupal / Core | Unknown | 2026-12-20 |
+| [**Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-133146)<br/><sub>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</sub> | 2026-12-17 | Ping Identity / PingAM | Unknown | 2026-12-20 |
 
-_CISA KEV catalog refreshed 2026-12-16 20:17 UTC · 1,850 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-17 20:04 UTC · 1,853 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-16 20:17 UTC · 1,850 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
-<p align="center"><sub>2026-12-17 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Every hands-on lab is a rehearsal for defending something real.</i></p>
+<p align="center"><sub>2026-12-18 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
