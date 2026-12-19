@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Barracuda Email Security Gateway OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-151754)<br/><sub>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</sub> | 2026-12-17 | Barracuda Networks / Email Security Gateway (ESG) | Unknown | 2026-12-20 |
-| [**Drupal Core Missing Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-154269)<br/><sub>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</sub> | 2026-12-17 | Drupal / Core | Unknown | 2026-12-20 |
-| [**Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-133146)<br/><sub>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</sub> | 2026-12-17 | Ping Identity / PingAM | Unknown | 2026-12-20 |
+| [**Acronis Backup Improper Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
+| [**Acronis Backup OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152079)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
+| [**Mitel MiCollab OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-146888)<br/><sub>Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.</sub> | 2026-12-18 | Mitel / MiCollab | Unknown | 2026-12-21 |
 
-_CISA KEV catalog refreshed 2026-12-17 20:04 UTC · 1,853 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-18 19:46 UTC · 1,861 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-17 20:04 UTC · 1,853 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Every hands-on lab is a rehearsal for defending something real.</i></p>
-<p align="center"><sub>2026-12-18 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Build with curiosity. Test with rigor. Leave the system safer.</i></p>
+<p align="center"><sub>2026-12-19 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
