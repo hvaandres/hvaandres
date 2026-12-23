@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Acronis Backup Improper Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
-| [**Acronis Backup OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152079)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
-| [**Mitel MiCollab OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-146888)<br/><sub>Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.</sub> | 2026-12-18 | Mitel / MiCollab | Unknown | 2026-12-21 |
+| [**ServiceNow AI Platform Unsafe Reflection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)<br/><sub>ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.</sub> | 2026-12-22 | ServiceNow / ServiceNow AI Platform | Unknown | 2026-12-25 |
+| [**Apple iOS and iPadOS SQL Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)<br/><sub>Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.</sub> | 2026-12-22 | Apple / iOS and iPadOS | Unknown | 2026-12-25 |
+| [**Acronis Backup Improper Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
 
-_CISA KEV catalog refreshed 2026-12-18 19:46 UTC · 1,861 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-22 17:44 UTC · 1,863 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-18 19:46 UTC · 1,861 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Make the secure path the path students know how to build.</i></p>
-<p align="center"><sub>2026-12-22 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
+<p align="center"><sub>2026-12-23 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
