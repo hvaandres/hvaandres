@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**ServiceNow AI Platform Unsafe Reflection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)<br/><sub>ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.</sub> | 2026-12-22 | ServiceNow / ServiceNow AI Platform | Unknown | 2026-12-25 |
-| [**Apple iOS and iPadOS SQL Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)<br/><sub>Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.</sub> | 2026-12-22 | Apple / iOS and iPadOS | Unknown | 2026-12-25 |
-| [**Acronis Backup Improper Authorization Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152070)<br/><sub>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.</sub> | 2026-12-18 | Acronis / Acronis Backup | Unknown | 2027-01-01 |
+| [**Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)<br/><sub>Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.</sub> | 2026-12-23 | Quantum / CatDV | Unknown | 2026-12-26 |
+| [**Quantum CatDV Server Missing Authentication for Critical Function Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)<br/><sub>Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.</sub> | 2026-12-23 | Quantum / CatDV | Unknown | 2026-12-26 |
+| [**Six Apart Movable Type OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)<br/><sub>Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.</sub> | 2026-12-23 | Six Apart / Movable Type | Unknown | 2026-12-26 |
 
-_CISA KEV catalog refreshed 2026-12-22 17:44 UTC · 1,863 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-23 17:48 UTC · 1,867 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-22 17:44 UTC · 1,863 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
-<p align="center"><sub>2026-12-23 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
+<p align="center"><sub>2026-12-24 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
