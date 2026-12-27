@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-23 17:48 UTC · 1,867 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Build with curiosity. Test with rigor. Leave the system safer.</i></p>
-<p align="center"><sub>2026-12-26 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>The best security lesson is one a student can test, break, and rebuild.</i></p>
+<p align="center"><sub>2026-12-27 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
