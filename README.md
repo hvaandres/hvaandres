@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)<br/><sub>Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.</sub> | 2026-12-23 | Quantum / CatDV | Unknown | 2026-12-26 |
-| [**Quantum CatDV Server Missing Authentication for Critical Function Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)<br/><sub>Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.</sub> | 2026-12-23 | Quantum / CatDV | Unknown | 2026-12-26 |
-| [**Six Apart Movable Type OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)<br/><sub>Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.</sub> | 2026-12-23 | Six Apart / Movable Type | Unknown | 2026-12-26 |
+| [**SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)<br/><sub>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.</sub> | 2026-12-28 | SonicWall / SMA1000 Appliances | Unknown | 2026-12-31 |
+| [**Six Apart Movable Type Code Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)<br/><sub>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.</sub> | 2026-12-28 | Six Apart / Movable Type | Unknown | 2026-12-31 |
+| [**Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)<br/><sub>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.</sub> | 2026-12-28 | Rocket Software / Rocket Terminal Emulator | Unknown | 2026-12-31 |
 
-_CISA KEV catalog refreshed 2026-12-23 17:48 UTC · 1,867 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-28 18:50 UTC · 1,870 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-23 17:48 UTC · 1,867 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Curiosity finds the edge case; practice turns it into protection.</i></p>
-<p align="center"><sub>2026-12-28 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Make the secure path the path students know how to build.</i></p>
+<p align="center"><sub>2026-12-29 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
