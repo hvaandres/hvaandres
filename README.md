@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
-| [**SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)<br/><sub>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.</sub> | 2026-12-28 | SonicWall / SMA1000 Appliances | Unknown | 2026-12-31 |
-| [**Six Apart Movable Type Code Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)<br/><sub>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.</sub> | 2026-12-28 | Six Apart / Movable Type | Unknown | 2026-12-31 |
-| [**Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)<br/><sub>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.</sub> | 2026-12-28 | Rocket Software / Rocket Terminal Emulator | Unknown | 2026-12-31 |
+| [**Validator Nu.Validator Improper Control of Generation of Code Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)<br/><sub>Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.</sub> | 2026-12-29 | Validator / Nu.Validator | Unknown | 2027-01-01 |
+| [**pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)<br/><sub>pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.</sub> | 2026-12-29 | pluginsGLPI / GenericObject | Unknown | 2027-01-01 |
+| [**Teclib GLPI Files or Directories Accessible to External Parties Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)<br/><sub>Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI&#x27;s files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.</sub> | 2026-12-29 | GLPI Project / Teclib / GLPI | Unknown | 2027-01-01 |
 
-_CISA KEV catalog refreshed 2026-12-28 18:50 UTC · 1,870 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-29 17:48 UTC · 1,874 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-28 18:50 UTC · 1,870 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Make the secure path the path students know how to build.</i></p>
-<p align="center"><sub>2026-12-29 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Automation gives careful thinking room to scale.</i></p>
+<p align="center"><sub>2026-12-30 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
