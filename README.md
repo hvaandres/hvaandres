@@ -171,11 +171,11 @@ The three newest vulnerabilities added to CISA's Known Exploited Vulnerabilities
 <!--START_SECTION:cisa-kev-->
 | Vulnerability | Added (CISA date) | Vendor / product | Ransomware use | Remediation due |
 | --- | --- | --- | --- | --- |
+| [**Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)<br/><sub>Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.</sub> | 2026-12-31 | Halo Service Solutions / HaloPSA | Unknown | 2027-01-03 |
 | [**Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-107105)<br/><sub>Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.</sub> | 2026-12-30 | Trellix / Trellix HX Console | Unknown | 2027-01-02 |
 | [**Broadcom VMware vCenter OS Command Injection Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-149566)<br/><sub>Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.</sub> | 2026-12-30 | Broadcom / VMware vCenter | Unknown | 2027-01-02 |
-| [**Trellix HX Console Server-Side Request Forgery Vulnerability**](https://nvd.nist.gov/vuln/detail/CVE-2026-13403)<br/><sub>Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.</sub> | 2026-12-30 | Trellix / Trellix HX Console | Unknown | 2027-01-02 |
 
-_CISA KEV catalog refreshed 2026-12-30 15:51 UTC · 1,882 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
+_CISA KEV catalog refreshed 2026-12-31 16:00 UTC · 1,883 exploited vulnerabilities tracked · [Catalog source](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)_
 <!--END_SECTION:cisa-kev-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-30 15:51 UTC · 1,882 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>AI is most useful when people can explain, test, and challenge its decisions.</i></p>
-<p align="center"><sub>2026-12-31 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Every hands-on lab is a rehearsal for defending something real.</i></p>
+<p align="center"><sub>2027-01-01 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
