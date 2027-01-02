@@ -195,11 +195,11 @@ _CISA KEV catalog refreshed 2026-12-31 16:00 UTC · 1,883 exploited vulnerabilit
 
 <p align="center"><img src="./assets/activity-dashboard.svg" alt="Daily GitHub activity dashboard showing a 30-day event breakdown and latest update time." width="100%" /></p>
 
+- **Jan 02, 2027 · 05:33 UTC** — Forked [sunknudsen/guides](https://github.com/sunknudsen/guides) to [a new repository](https://github.com/hvaandres/guides)
 - **Dec 09, 2026 · 06:10 UTC** — Starred [earljax-cybr/cyber-uvu-student-projects](https://github.com/earljax-cybr/cyber-uvu-student-projects)
 - **Dec 09, 2026 · 02:47 UTC** — Forked [AshersHolland/ravenridge-murder-mystery-lab](https://github.com/AshersHolland/ravenridge-murder-mystery-lab) to [a new repository](https://github.com/hvaandres/ravenridge-murder-mystery-lab)
 - **Dec 09, 2026 · 02:47 UTC** — Starred [AshersHolland/ravenridge-murder-mystery-lab](https://github.com/AshersHolland/ravenridge-murder-mystery-lab)
 - **Dec 08, 2026 · 05:04 UTC** — Starred [jbr-ish/IT3200](https://github.com/jbr-ish/IT3200)
-- **Dec 08, 2026 · 04:59 UTC** — Starred [nmeyers103/aws-cloud-study-timer](https://github.com/nmeyers103/aws-cloud-study-timer)
 <!--END_SECTION:activity-->
 
 ---
@@ -228,7 +228,7 @@ _CISA KEV catalog refreshed 2026-12-31 16:00 UTC · 1,883 exploited vulnerabilit
 <p align="center"><i>Daily Inspiration</i></p>
 
 <!--START_SECTION:inspiration-->
-<p align="center"><i>Every hands-on lab is a rehearsal for defending something real.</i></p>
-<p align="center"><sub>2027-01-01 UTC · A daily thought for builders</sub></p>
+<p align="center"><i>Build with curiosity. Test with rigor. Leave the system safer.</i></p>
+<p align="center"><sub>2027-01-02 UTC · A daily thought for builders</sub></p>
 <!--END_SECTION:inspiration-->
 
